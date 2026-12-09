@@ -242,6 +242,67 @@ textarea:focus-visible {
   border-color: #fff;
 }
 
+.button.wa-btn {
+  background: var(--brand);
+  color: #fff;
+  border-color: var(--brand);
+}
+
+.button.wa-btn:hover {
+  background: var(--deep);
+  border-color: var(--deep);
+}
+
+.wa-price-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--brand);
+}
+
+.wa-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #25d366;
+  flex: none;
+}
+
+.wa-concierge-box {
+  background: var(--cream);
+  border: 1.5px solid var(--deep);
+  border-left: 5px solid var(--brand);
+  padding: 18px 20px;
+  margin: 18px 0;
+  display: grid;
+  gap: 10px;
+}
+
+.wa-concierge-box .eyebrow {
+  margin: 0;
+  color: var(--brand);
+}
+
+.wa-concierge-box p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.wa-concierge-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.sku-card-actions .button.icon-only {
+  flex: 0 0 auto;
+  padding: 8px 12px;
+}
+
 .text-link {
   display: inline-flex;
   align-items: center;

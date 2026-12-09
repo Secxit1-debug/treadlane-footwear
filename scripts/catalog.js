@@ -19,7 +19,7 @@
     const catSelect = document.getElementById("filter-category");
     const seriesSelect = document.getElementById("filter-series");
     const sizeSelect = document.getElementById("filter-size");
-    const priceSelect = document.getElementById("filter-price");
+    const colorSelect = document.getElementById("filter-color");
     const sortSelect = document.getElementById("catalog-sort");
     const seriesBar = document.getElementById("series-chip-bar");
     const statusEl = document.getElementById("catalog-status");
@@ -33,7 +33,7 @@
       category: "",
       series: "",
       size: "",
-      priceMax: "",
+      colorTone: "",
       sort: "featured",
       view: "grid",
       page: 1
@@ -103,7 +103,20 @@
         if (state.category && item.category !== state.category) return false;
         if (state.series && item.series !== state.series) return false;
         if (state.size && !(item.sizes || []).includes(state.size)) return false;
-        if (state.priceMax && item.priceWholesale > Number(state.priceMax)) return false;
+        if (state.colorTone) {
+          const c = (item.color || "").toLowerCase();
+          const toneGroups = {
+            white: ["white", "cream", "ivory", "bone", "oat"],
+            grey: ["grey", "silver", "cement", "stone", "elephant"],
+            black: ["black", "charcoal", "stealth"],
+            blue: ["blue", "navy", "aqua", "sky"],
+            green: ["green", "olive", "mint", "moss"],
+            pink: ["pink", "lavender", "lilac", "plum", "violet", "rose"],
+            brown: ["brown", "espresso", "gum", "khaki", "sand", "coffee", "mushroom"]
+          };
+          const terms = toneGroups[state.colorTone] || [state.colorTone];
+          if (!terms.some((t) => c.includes(t))) return false;
+        }
         if (q) {
           const hay = `${item.name} ${item.code} ${item.series} ${item.color} ${item.categoryLabel} ${item.id}`.toLowerCase();
           if (!hay.includes(q)) return false;
@@ -111,12 +124,10 @@
         return true;
       });
 
-      if (state.sort === "price-asc") {
-        list = [...list].sort((a, b) => a.priceWholesale - b.priceWholesale);
-      } else if (state.sort === "price-desc") {
-        list = [...list].sort((a, b) => b.priceWholesale - a.priceWholesale);
-      } else if (state.sort === "series") {
+      if (state.sort === "series") {
         list = [...list].sort((a, b) => a.series.localeCompare(b.series));
+      } else if (state.sort === "code") {
+        list = [...list].sort((a, b) => a.code.localeCompare(b.code));
       }
       return list;
     }
@@ -150,6 +161,7 @@
       }
 
       const esc = window.Treadlane.escapeHtml;
+      const waNum = window.Treadlane.WA_NUMBER;
       if (state.view === "list") {
         resultsEl.className = "product-rows";
         resultsEl.innerHTML = slice
@@ -157,6 +169,8 @@
             const primaryImg = (item.images && item.images[0]) || item.localThumb || "";
             const fallback = item.localThumb || "assets/shoes/1906r-1.jpg";
             const lazyAttr = idx < 8 ? "" : ' loading="lazy"';
+            const waMsg = `Hello Treadlane Footwear, I'd like to ask the price and stock for ${item.name} (${item.code}, ${item.series} series).`;
+            const waHref = `https://wa.me/${waNum}?text=${encodeURIComponent(waMsg)}`;
             return `
               <li class="product-row">
                 <a class="row-thumbnail" href="product.html?id=${encodeURIComponent(item.id)}">
@@ -173,10 +187,11 @@
                 </div>
                 <div class="row-right">
                   <div style="text-align:right">
-                    <div class="sku-price">$${item.priceWholesale} <small>/ pair</small></div>
-                    <div style="font-size:11px;color:var(--brand);font-weight:700">Bulk $${item.priceBulk} · MOQ ${item.moq}</div>
+                    <div class="wa-price-note"><span class="wa-dot" aria-hidden="true"></span>Inquire price on WhatsApp</div>
+                    <div style="font-size:11px;color:var(--muted);font-weight:700">MOQ ${item.moq} · Mixed EU sizes</div>
                   </div>
-                  <button type="button" class="button solid" data-add-quote="${esc(item.id)}" style="min-height:38px;padding:8px 14px">+ Quote</button>
+                  <a class="button wa-btn" href="${waHref}" target="_blank" rel="noopener noreferrer" style="min-height:38px;padding:8px 14px">WhatsApp Price &#8599;</a>
+                  <button type="button" class="button ghost" data-add-quote="${esc(item.id)}" style="min-height:38px;padding:8px 12px" title="Add to Shortlist">+</button>
                 </div>
               </li>`;
           })
@@ -188,6 +203,8 @@
             const primaryImg = (item.images && item.images[0]) || item.localThumb || "";
             const fallback = item.localThumb || "assets/shoes/1906r-1.jpg";
             const lazyAttr = idx < 8 ? "" : ' loading="lazy"';
+            const waMsg = `Hello Treadlane Footwear, I'd like to ask the price and stock for ${item.name} (${item.code}, ${item.series} series).`;
+            const waHref = `https://wa.me/${waNum}?text=${encodeURIComponent(waMsg)}`;
             return `
               <article class="sku-card">
                 <a class="sku-card-media" href="product.html?id=${encodeURIComponent(item.id)}">
@@ -199,12 +216,13 @@
                   <div class="sku-card-meta">${esc(item.code)} · ${esc(item.color)}</div>
                   <div class="sku-card-meta">${esc(item.sizeRange)}</div>
                   <div class="sku-card-price-row">
-                    <span class="sku-price">$${item.priceWholesale} <small>/ pr FOB</small></span>
-                    <span style="font-size:12px;color:var(--brand);font-weight:700">Bulk $${item.priceBulk}</span>
+                    <span class="wa-price-note"><span class="wa-dot" aria-hidden="true"></span>Ask price on WhatsApp</span>
+                    <span style="font-size:12px;color:var(--muted);font-weight:700">MOQ ${item.moq}</span>
                   </div>
                   <div class="sku-card-actions">
                     <a class="button ghost" href="product.html?id=${encodeURIComponent(item.id)}">Details</a>
-                    <button type="button" class="button solid" data-add-quote="${esc(item.id)}">+ Quote</button>
+                    <a class="button wa-btn" href="${waHref}" target="_blank" rel="noopener noreferrer">WhatsApp &#8599;</a>
+                    <button type="button" class="button ghost icon-only" data-add-quote="${esc(item.id)}" title="Add to Shortlist" aria-label="Add ${esc(item.code)} to shortlist">+</button>
                   </div>
                 </div>
               </article>`;
@@ -260,13 +278,13 @@
       state.category = "";
       state.series = "";
       state.size = "";
-      state.priceMax = "";
+      state.colorTone = "";
       state.page = 1;
       if (searchInput) searchInput.value = "";
       if (catSelect) catSelect.value = "";
       if (seriesSelect) seriesSelect.value = "";
       if (sizeSelect) sizeSelect.value = "";
-      if (priceSelect) priceSelect.value = "";
+      if (colorSelect) colorSelect.value = "";
       render();
     }
 
@@ -298,9 +316,9 @@
         render();
       });
     }
-    if (priceSelect) {
-      priceSelect.addEventListener("change", () => {
-        state.priceMax = priceSelect.value;
+    if (colorSelect) {
+      colorSelect.addEventListener("change", () => {
+        state.colorTone = colorSelect.value;
         state.page = 1;
         render();
       });

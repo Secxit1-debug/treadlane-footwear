@@ -76,15 +76,25 @@
       .join("");
 
     document.getElementById("detail-tiers").innerHTML = `
-      <div class="tier-box"><span>Sample (1–9 pr)</span><strong>$${product.priceSample}</strong></div>
-      <div class="tier-box"><span>Wholesale (10–49)</span><strong>$${product.priceWholesale}</strong></div>
-      <div class="tier-box"><span>Bulk (50–199)</span><strong>$${product.priceBulk}</strong></div>
-      <div class="tier-box"><span>OEM / 200+</span><strong>$${product.priceOem}</strong></div>
+      <div class="tier-box"><span>Sample Order</span><strong>1–9 Pairs</strong></div>
+      <div class="tier-box"><span>Wholesale MOQ</span><strong>${product.moq} Pairs</strong></div>
+      <div class="tier-box"><span>OEM Box Run</span><strong>100+ Pairs</strong></div>
+      <div class="tier-box"><span>Dispatch</span><strong>5–18 Days</strong></div>
     `;
 
     // EU Size selector
     let selectedSize = "Mixed EU 36–45";
     const sizeMatrix = document.getElementById("detail-size-matrix");
+    const qtyInput = document.getElementById("detail-qty");
+    const waBtn = document.getElementById("detail-wa-link");
+
+    function updateWhatsAppLink() {
+      if (!waBtn) return;
+      const qty = Math.max(1, parseInt(qtyInput && qtyInput.value, 10) || 10);
+      const msg = `Hello Treadlane Footwear, I'd like to ask the price and stock for ${product.name} (${product.code}, ${product.series} series) — Size preference: ${selectedSize}, Quantity: ${qty} pairs.`;
+      waBtn.href = `https://wa.me/${window.Treadlane.WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+    }
+
     if (sizeMatrix) {
       const opts = ["Mixed EU 36–45", ...(product.sizes || [])];
       sizeMatrix.innerHTML = opts
@@ -99,13 +109,18 @@
           selectedSize = btn.getAttribute("data-pick-size");
           sizeMatrix.querySelectorAll("[data-pick-size]").forEach((b) => b.setAttribute("aria-pressed", "false"));
           btn.setAttribute("aria-pressed", "true");
+          updateWhatsAppLink();
         });
       });
     }
 
+    if (qtyInput) {
+      qtyInput.addEventListener("change", updateWhatsAppLink);
+      qtyInput.addEventListener("input", updateWhatsAppLink);
+    }
+
     // Add to Quote / Direct Inquiry links
     const addBtn = document.getElementById("detail-add-quote");
-    const qtyInput = document.getElementById("detail-qty");
     if (addBtn) {
       addBtn.addEventListener("click", () => {
         const qty = Math.max(1, parseInt(qtyInput && qtyInput.value, 10) || 10);
@@ -118,11 +133,7 @@
       enquireLink.href = `quote.html?product=${encodeURIComponent(product.category)}&model=${encodeURIComponent(`${product.code} — ${product.name}`)}`;
     }
 
-    const waBtn = document.getElementById("detail-wa-link");
-    if (waBtn) {
-      const msg = `Hello Treadlane Footwear, I'd like a wholesale FOB quote for ${product.name} (${product.code}, ${product.series} series). Please confirm MOQ, carton packing and dispatch timing.`;
-      waBtn.href = `https://wa.me/${window.Treadlane.WA_NUMBER}?text=${encodeURIComponent(msg)}`;
-    }
+    updateWhatsAppLink();
 
     // Specs Table
     document.getElementById("detail-spec-table").innerHTML = `
@@ -163,7 +174,7 @@
               <div class="sku-card-body">
                 <a class="sku-card-title" href="product.html?id=${encodeURIComponent(item.id)}">${esc(item.name)}</a>
                 <div class="sku-card-price-row">
-                  <span class="sku-price">$${item.priceWholesale} <small>/ pr FOB</small></span>
+                  <span class="wa-price-note"><span class="wa-dot" aria-hidden="true"></span>Ask price on WhatsApp</span>
                 </div>
               </div>
             </article>`;

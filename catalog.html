@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#102b2e">
   <title>Wholesale Footwear Catalog (981 Models) | Treadlane Footwear Export</title>
-  <meta name="description" content="Search 981 wholesale footwear models across 9060, 1906R, MR530, MR740, 2002R, 990 and 991 series. Filter by EU size, colorway and FOB pricing tier.">
+  <meta name="description" content="Explore 981 footwear models across 9060, 1906R, MR530, MR740, 2002R, 990 and 991 series. Filter by EU size or colorway and inquire price directly on WhatsApp.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -97,7 +97,7 @@
         <div>
           <p class="eyebrow">THE FOOTWEAR COLLECTION</p>
           <h1>Find the right silhouette.</h1>
-          <p class="catalog-intro-copy">Retro runners, sculpted dad sneakers, heritage suede and slip-on mules. Filter by series, colorway, EU size run or wholesale FOB tier.</p>
+          <p class="catalog-intro-copy">Retro runners, sculpted dad sneakers, heritage suede and slip-on mules. Filter by series, colorway or EU size run, and ask for pricing directly on WhatsApp.</p>
         </div>
         <div class="collection-count">
           <strong id="catalog-total-count">981</strong>
@@ -144,13 +144,16 @@
             </label>
 
             <label>
-              Max Wholesale FOB (USD)
-              <select id="filter-price">
-                <option value="">Any Wholesale Tier</option>
-                <option value="35">Up to $35 / pair</option>
-                <option value="45">Up to $45 / pair</option>
-                <option value="55">Up to $55 / pair</option>
-                <option value="70">Up to $70 / pair</option>
+              Colorway Tone
+              <select id="filter-color">
+                <option value="">All Colorways</option>
+                <option value="white">White / Cream / Ivory</option>
+                <option value="grey">Grey / Silver</option>
+                <option value="black">Black / Charcoal</option>
+                <option value="blue">Blue / Navy</option>
+                <option value="green">Green / Olive</option>
+                <option value="pink">Pink / Lavender</option>
+                <option value="brown">Brown / Oat / Gum</option>
               </select>
             </label>
           </div>
@@ -180,9 +183,8 @@
             Sort:
             <select id="catalog-sort" style="padding:7px 10px;border:1px solid var(--line);background:#fff">
               <option value="featured">Recommended</option>
-              <option value="price-asc">FOB Price: Low to High</option>
-              <option value="price-desc">FOB Price: High to Low</option>
               <option value="series">Series A–Z</option>
+              <option value="code">Model Code</option>
             </select>
           </label>
           <div class="view-switch" role="group" aria-label="Layout view">

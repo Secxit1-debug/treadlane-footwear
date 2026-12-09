@@ -20,16 +20,16 @@
       hero_h1_1: "Retro Runners &",
       hero_h1_2: "Chunky Sneakers",
       hero_intro:
-        "We supply 981+ retro running, sculpted dad-sneaker, heritage suede and slip-on silhouettes directly from our Jinjiang production lines. Flexible MOQ from 10 pairs, custom OEM shoeboxes and global FOB/CIF shipping.",
+        "Explore our 981+ retro running, sculpted dad-sneaker, heritage suede and slip-on showroom directly from Jinjiang production lines. Message us on WhatsApp anytime to check real-time stock and pricing.",
       hero_cta1: "Browse all 981 models",
       hero_cta2: "Wholesale & OEM enquiry",
       hero_watch: "Explore factory workflow",
       ben_1_t: "Factory direct",
-      ben_1_p: "Direct wholesale pricing from Jinjiang footwear production lines",
+      ben_1_p: "Direct factory sourcing from Jinjiang footwear production lines",
       ben_2_t: "Your brand, your box",
       ben_2_p: "Custom OEM shoeboxes, hangtags, tissue paper and master cartons",
-      ben_3_t: "Wholesale volume",
-      ben_3_p: "Tiered FOB pricing from 10-pair mixed trials to container loads",
+      ben_3_t: "WhatsApp direct",
+      ben_3_p: "Message us on WhatsApp anytime for live pricing, sizing and shipping quotes",
       showroom_kicker: "PRODUCT RANGE",
       showroom_h2: "Choose your silhouette.",
       showroom_p: "Compare chunky sculpted runners, breathable mesh joggers, heritage suede models and resort mules before requesting a quote.",
@@ -38,7 +38,7 @@
       faq_h2: "Before you order",
       inq_kicker: "Request a wholesale quote",
       inq_h2: "Tell us what you need to source.",
-      inq_p: "Send your model series, quantity and destination port to receive a tailored FOB/CIF quotation, carton packing spec and dispatch estimate."
+      inq_p: "Send your model series, quantity and destination port to confirm availability, carton packing spec and pricing directly via WhatsApp or email."
     },
     zh: {
       topline: "面向海外进口商、批发分销商、买手店与跨境独立站采购",
@@ -47,29 +47,29 @@
       nav_oem: "OEM定制包装",
       nav_guides: "采购指南",
       nav_quote: "获取批发报价",
-      hero_kicker: "工厂直供 · OEM 贴牌包装 · 外贸批发",
+      hero_kicker: "工厂直供 · OEM 贴牌包装 · 外贸展厅",
       hero_h1_1: "复古跑鞋与",
-      hero_h1_2: "老爹鞋外贸直供",
+      hero_h1_2: "老爹鞋外贸展示",
       hero_intro:
-        "依托晋江现代化制鞋产线，直供 981 款复古跑鞋、老爹鞋、麂皮经典休闲鞋与半拖系列。支持 10 双起混码试单、OEM 定制鞋盒与全球 FOB/CIF 出口发运。",
+        "依托晋江现代化制鞋产线，展示 981 款复古跑鞋、老爹鞋、麂皮经典休闲鞋与半拖系列。支持 10 双起混码试单与 OEM 定制鞋盒，如需购买欢迎随时在 WhatsApp 咨询实时价格。",
       hero_cta1: "浏览全部 981 款鞋型",
-      hero_cta2: "批发与 OEM 询盘",
+      hero_cta2: "批发与 OEM 询价",
       hero_watch: "查看工厂生产流程",
       ben_1_t: "工厂源头直供",
       ben_1_p: "晋江制鞋基地直接出货，无中间商加价",
       ben_2_t: "定制品牌包装",
       ben_2_p: "支持定制外贸鞋盒、吊牌、拷贝纸与出口外箱",
-      ben_3_t: "阶梯批发报价",
-      ben_3_p: "10 双试单到大货整柜均可提供阶梯 FOB 美金报价",
+      ben_3_t: "WhatsApp 实时报价",
+      ben_3_p: "网页仅作展示，如需购买请直接在 WhatsApp 询问实时报价与尺码库存",
       showroom_kicker: "产品矩阵",
       showroom_h2: "按系列挑选鞋款。",
-      showroom_p: "在提交询盘前，先对比老爹鞋、透气网面跑鞋、复古麂皮休闲鞋及半拖系列规格。",
+      showroom_p: "先对比老爹鞋、透气网面跑鞋、复古麂皮休闲鞋及半拖系列，再在 WhatsApp 联系询价。",
       featured_kicker: "热销出口推荐",
-      featured_h2: "现货快反主推鞋款。",
+      featured_h2: "主推展示鞋款。",
       faq_h2: "下单前常见问题",
-      inq_kicker: "申请外贸批发报价",
+      inq_kicker: "申请外贸报价",
       inq_h2: "告诉我们您的采购需求。",
-      inq_p: "填写所需系列、预估采购数量和目的港，即可一键生成完整外贸询盘单，并支持通过 WhatsApp 或邮件发送。"
+      inq_p: "填写所需系列、预估数量和目的港，即可生成询盘单并在 WhatsApp 上向我们询问价格与交期。"
     },
     es: {
       topline: "Para importadores, distribuidores y compradores mayoristas de calzado",
@@ -78,29 +78,29 @@
       nav_oem: "Empaque OEM",
       nav_guides: "Guías de Compra",
       nav_quote: "Solicitar cotización",
-      hero_kicker: "FÁBRICA DIRECTA · MARCA PRIVADA OEM · MAYOREO",
+      hero_kicker: "FÁBRICA DIRECTA · MARCA PRIVADA OEM · CATÁLOGO",
       hero_h1_1: "Runners Retro y",
       hero_h1_2: "Zapatillas Chunky",
       hero_intro:
-        "Suministramos más de 981 modelos de zapatillas retro, runners técnicos y calzado casual directamente desde nuestra fábrica en Jinjiang. Pedido mínimo desde 10 pares y envío global FOB/CIF.",
+        "Explora más de 981 modelos de zapatillas retro, runners técnicos y calzado casual directamente desde nuestra fábrica en Jinjiang. Para comprar o consultar precios, escríbenos por WhatsApp.",
       hero_cta1: "Ver los 981 modelos",
       hero_cta2: "Consulta mayorista y OEM",
       hero_watch: "Ver proceso de fábrica",
       ben_1_t: "Directo de fábrica",
-      ben_1_p: "Precios mayoristas directos de nuestra línea de producción",
+      ben_1_p: "Suministro directo desde nuestra línea de producción en Jinjiang",
       ben_2_t: "Tu marca, tu caja",
       ben_2_p: "Cajas OEM personalizadas, etiquetas y cartones de exportación",
-      ben_3_t: "Precio por volumen",
-      ben_3_p: "Tarifas escalonadas desde 10 pares hasta contenedor completo",
+      ben_3_t: "Precios por WhatsApp",
+      ben_3_p: "Catálogo de exhibición: consulta precios y tallas directamente por WhatsApp",
       showroom_kicker: "CATÁLOGO DE PRODUCTOS",
       showroom_h2: "Elige tu silueta.",
-      showroom_p: "Compara zapatillas chunky, runners de malla transpirable, gamuza clásica y mules antes de cotizar.",
+      showroom_p: "Compara zapatillas chunky, runners de malla transpirable, gamuza clásica y mules antes de consultar por WhatsApp.",
       featured_kicker: "SELECCIÓN DE EXPORTACIÓN",
-      featured_h2: "Modelos destacados listos para envío.",
+      featured_h2: "Modelos destacados.",
       faq_h2: "Antes de ordenar",
-      inq_kicker: "Solicitar cotización mayorista",
+      inq_kicker: "Solicitar cotización por WhatsApp",
       inq_h2: "Cuéntanos qué necesitas importar.",
-      inq_p: "Envía la serie, cantidad estimada y puerto de destino para recibir precios FOB/CIF y fecha de despacho."
+      inq_p: "Envía la serie, cantidad estimada y puerto de destino para confirmar disponibilidad y precio por WhatsApp."
     }
   };
 
@@ -151,7 +151,6 @@
         code: product.code,
         name: product.name,
         series: product.series,
-        priceWholesale: product.priceWholesale,
         thumb: product.localThumb || (product.images && product.images[0]) || "",
         qty: qty || 10,
         size: size || "Mixed EU 36–45"
@@ -243,7 +242,7 @@
             <img src="${escapeHtml(item.thumb || "assets/shoes/1906r-1.jpg")}" alt="${escapeHtml(item.code)}" loading="lazy">
             <div style="min-width:0">
               <div style="font-weight:700;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${escapeHtml(item.name)}</div>
-              <div style="font-size:12px;color:var(--muted)">${escapeHtml(item.code)} · ~$${item.priceWholesale}/pr · ${escapeHtml(item.size || "Mixed EU 36–45")}</div>
+              <div style="font-size:12px;color:var(--muted)">${escapeHtml(item.code)} · ${escapeHtml(item.series)} · ${escapeHtml(item.size || "Mixed EU 36–45")}</div>
               <div style="margin-top:6px;display:flex;align-items:center;gap:6px">
                 <label style="font-size:11px;color:var(--muted)">Pairs:
                   <input type="number" min="1" step="5" value="${qty}" data-cart-qty="${escapeHtml(item.id)}" style="width:66px;padding:3px 6px;border:1px solid var(--line);font-size:12px">
@@ -394,6 +393,8 @@
     grid.innerHTML = picks
       .map((item) => {
         const imgSrc = item.localThumb || (item.images && item.images[0]) || "";
+        const waMsg = `Hello Treadlane Footwear, I'd like to ask the price and stock for ${item.name} (${item.code}, ${item.series} series).`;
+        const waHref = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(waMsg)}`;
         return `
           <article class="sku-card">
             <a class="sku-card-media" href="product.html?id=${encodeURIComponent(item.id)}">
@@ -404,12 +405,13 @@
               <a class="sku-card-title" href="product.html?id=${encodeURIComponent(item.id)}">${escapeHtml(item.name)}</a>
               <div class="sku-card-meta">${escapeHtml(item.code)} · ${escapeHtml(item.sizeRange)}</div>
               <div class="sku-card-price-row">
-                <span class="sku-price">$${item.priceWholesale} <small>/ pair FOB</small></span>
-                <span style="font-size:12px;color:var(--brand);font-weight:700">MOQ ${item.moq}</span>
+                <span class="wa-price-note"><span class="wa-dot" aria-hidden="true"></span>Ask price on WhatsApp</span>
+                <span style="font-size:12px;color:var(--muted);font-weight:700">MOQ ${item.moq}</span>
               </div>
               <div class="sku-card-actions">
                 <a class="button ghost" href="product.html?id=${encodeURIComponent(item.id)}">Specs</a>
-                <button type="button" class="button solid" data-add-quote="${escapeHtml(item.id)}">+ Quote</button>
+                <a class="button wa-btn" href="${waHref}" target="_blank" rel="noopener noreferrer">WhatsApp &#8599;</a>
+                <button type="button" class="button ghost icon-only" data-add-quote="${escapeHtml(item.id)}" title="Add to Shortlist" aria-label="Add ${escapeHtml(item.code)} to shortlist">+</button>
               </div>
             </div>
           </article>`;
